@@ -1,0 +1,40 @@
+# 数据库文件（不上传到代码仓库）
+data/ecocal.db
+data/ecocal.db-shm
+data/ecocal.db-wal
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# 图表输出（本地生成，不上传）
+output/*.png
+output/*.jpg
+output/*.pdf
+
+# Python 缓存
+__pycache__/
+scripts/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# macOS 系统文件
+.DS_Store
+.DS_Store?
+._*
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志
+*.log
+logs/

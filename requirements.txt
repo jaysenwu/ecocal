@@ -1,0 +1,5 @@
+ecocal>=0.0.6
+pandas
+matplotlib
+python-dateutil
+scipy
